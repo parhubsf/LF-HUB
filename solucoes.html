@@ -1,0 +1,1051 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nossas Soluções | LF HUB</title>
+  <meta name="description" content="Conheça as soluções financeiras da LF HUB: Estruturação de Operações Financeiras, Home Equity, Conta Escrow e Conta de Livre Movimentação.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <style>
+    :root {
+      --navy: #001326;
+      --navy-2: #061d34;
+      --navy-3: #0b2947;
+      --gold: #d6a342;
+      --gold-light: #e3b55c;
+      --gold-dark: #bc8526;
+      --white: #ffffff;
+      --off-white: #f8f8f7;
+      --text: #152234;
+      --muted: #627080;
+      --border: #e4e7ea;
+      --shadow: 0 10px 30px rgba(0, 17, 35, 0.10);
+      --max-width: 1280px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Montserrat", sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--max-width));
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+
+    .header {
+      min-height: 110px;
+      background: var(--navy);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      display: flex;
+      align-items: center;
+      position: relative;
+      z-index: 20;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-width: 255px;
+    }
+
+    .logo-symbol {
+      width: 68px;
+      height: 68px;
+      position: relative;
+      border: 3px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 27px;
+      font-style: italic;
+      font-weight: 800;
+      color: white;
+      transform: skew(-4deg);
+    }
+
+    .logo-symbol::before {
+      content: "";
+      width: 30px;
+      height: 3px;
+      background: white;
+      position: absolute;
+      left: 11px;
+      top: 31px;
+      transform: rotate(-13deg);
+      opacity: .9;
+    }
+
+    .logo-symbol span {
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .logo-title {
+      font-size: 31px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    .logo-title strong {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .logo-subtitle {
+      margin-top: 9px;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      color: rgba(255,255,255,.78);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav a {
+      position: relative;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: white;
+      transition: .25s;
+    }
+
+    .nav a:not(.contact-button)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -13px;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: width .25s;
+    }
+
+    .nav a:hover,
+    .nav a.active {
+      color: var(--gold-light);
+    }
+
+    .nav a:hover::after,
+    .nav a.active::after {
+      width: 100%;
+    }
+
+    .contact-button {
+      padding: 15px 21px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: white !important;
+      border-radius: 4px;
+      box-shadow: 0 7px 20px rgba(211, 157, 54, .25);
+    }
+
+    .mobile-menu-button {
+      display: none;
+      border: 0;
+      background: transparent;
+      font-size: 28px;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .page-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 105px 0 100px;
+      color: white;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(214,163,66,.16), transparent 27%),
+        linear-gradient(115deg, #001326 0%, #092746 65%, #0b2947 100%);
+    }
+
+    .page-hero::after {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      border: 1px solid rgba(214,163,66,.17);
+      border-radius: 50%;
+      right: -110px;
+      top: -170px;
+      box-shadow:
+        0 0 0 45px rgba(214,163,66,.035),
+        0 0 0 90px rgba(214,163,66,.025);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 19px;
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 35px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .page-hero h1 {
+      max-width: 760px;
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.12;
+      letter-spacing: -1.5px;
+      font-weight: 700;
+    }
+
+    .page-hero h1 span {
+      color: var(--gold);
+    }
+
+    .page-hero p {
+      max-width: 650px;
+      margin-top: 25px;
+      color: rgba(255,255,255,.83);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .hero-button {
+      margin-top: 32px;
+      min-height: 54px;
+      padding: 0 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      border-radius: 4px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      transition: .25s;
+    }
+
+    .hero-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(214,163,66,.23);
+    }
+
+    /* INTRODUÇÃO */
+
+    .intro {
+      padding: 65px 0 15px;
+      text-align: center;
+    }
+
+    .section-eyebrow {
+      color: var(--gold-dark);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      max-width: 750px;
+      margin: 9px auto 0;
+      color: #061429;
+      font-size: clamp(27px, 3vw, 37px);
+      line-height: 1.2;
+      letter-spacing: -.8px;
+    }
+
+    .title-line {
+      width: 55px;
+      height: 2px;
+      margin: 18px auto 0;
+      background: var(--gold);
+    }
+
+    .intro-description {
+      max-width: 760px;
+      margin: 20px auto 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* CARDS */
+
+    .solutions {
+      padding: 45px 0 85px;
+      background: #fff;
+    }
+
+    .solution-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .solution-card {
+      min-height: 390px;
+      padding: 34px 30px 27px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      background: white;
+      border: 1px solid #e9ecef;
+      border-top: 3px solid var(--gold);
+      box-shadow: 0 7px 25px rgba(0,21,44,.055);
+      transition: .3s;
+    }
+
+    .solution-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 17px 35px rgba(0,21,44,.11);
+      border-color: rgba(214,163,66,.55);
+    }
+
+    .card-icon {
+      width: 68px;
+      height: 68px;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 28px;
+      box-shadow: inset 0 0 0 2px rgba(213,162,64,.23);
+    }
+
+    .card-number {
+      margin-bottom: 7px;
+      color: var(--gold-dark);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+
+    .solution-card h3 {
+      margin-bottom: 13px;
+      color: #081729;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    .solution-card p {
+      color: #596575;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .card-link {
+      margin-top: auto;
+      padding-top: 25px;
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--gold-dark);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      transition: .25s;
+    }
+
+    .card-link i {
+      transition: transform .25s;
+    }
+
+    .card-link:hover i {
+      transform: translateX(5px);
+    }
+
+    /* DESTAQUE */
+
+    .highlight {
+      padding: 65px 0;
+      color: white;
+      background: var(--navy);
+    }
+
+    .highlight-content {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .highlight h2 {
+      max-width: 650px;
+      margin-top: 10px;
+      font-size: clamp(27px, 3vw, 36px);
+      line-height: 1.2;
+    }
+
+    .highlight h2 span {
+      color: var(--gold);
+    }
+
+    .highlight p {
+      max-width: 650px;
+      margin-top: 18px;
+      color: rgba(255,255,255,.78);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .highlight-points {
+      display: grid;
+      gap: 18px;
+    }
+
+    .highlight-point {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      color: rgba(255,255,255,.91);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .highlight-point i {
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(214,163,66,.55);
+      border-radius: 50%;
+      color: var(--gold);
+      font-size: 16px;
+    }
+
+    /* CTA */
+
+    .cta {
+      padding: 70px 20px;
+      text-align: center;
+      background: #f8f8f7;
+    }
+
+    .cta h2 {
+      color: #07172d;
+      font-size: clamp(26px, 3vw, 35px);
+      line-height: 1.25;
+    }
+
+    .cta p {
+      max-width: 650px;
+      margin: 15px auto 0;
+      color: #596575;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .cta .hero-button {
+      margin-top: 25px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+      padding: 38px 0 0;
+      background: var(--navy);
+      color: white;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr .8fr 1.15fr;
+      gap: 45px;
+      padding-bottom: 30px;
+    }
+
+    .footer-logo {
+      transform: scale(.77);
+      transform-origin: left top;
+      margin-bottom: -8px;
+    }
+
+    .footer-about p {
+      max-width: 330px;
+      color: rgba(255,255,255,.75);
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    .footer h4 {
+      margin-bottom: 15px;
+      color: var(--gold);
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 9px;
+      color: rgba(255,255,255,.82);
+      font-size: 11px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-links i {
+      width: 14px;
+      color: var(--gold);
+    }
+
+    .footer-contact p {
+      margin-bottom: 9px;
+      display: flex;
+      gap: 9px;
+      color: rgba(255,255,255,.84);
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    .footer-contact i {
+      width: 15px;
+      margin-top: 2px;
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      min-height: 45px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: rgba(255,255,255,.55);
+      font-size: 9px;
+    }
+
+    .footer-bottom a {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+
+    /* WHATSAPP */
+
+    .floating-whatsapp {
+      width: 56px;
+      height: 56px;
+      position: fixed;
+      right: 24px;
+      bottom: 25px;
+      z-index: 99;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #25d366;
+      color: white;
+      font-size: 29px;
+      box-shadow: 0 7px 23px rgba(0,0,0,.25);
+      transition: .25s;
+    }
+
+    .floating-whatsapp:hover {
+      transform: scale(1.08);
+    }
+
+    /* RESPONSIVO */
+
+    @media (max-width: 1100px) {
+      .nav {
+        gap: 18px;
+      }
+
+      .nav a {
+        font-size: 10px;
+      }
+
+      .solution-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 850px) {
+      .header {
+        min-height: 90px;
+      }
+
+      .mobile-menu-button {
+        display: block;
+      }
+
+      .nav {
+        display: none;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        right: 0;
+        padding: 25px 30px;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: stretch;
+        border-top: 1px solid rgba(255,255,255,.12);
+        box-shadow: 0 15px 30px rgba(0,0,0,.25);
+      }
+
+      .nav.open {
+        display: flex;
+      }
+
+      .nav a {
+        padding: 9px 0;
+        font-size: 12px;
+      }
+
+      .nav a::after {
+        display: none;
+      }
+
+      .contact-button {
+        justify-content: center;
+        padding: 15px;
+      }
+
+      .highlight-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: min(calc(100% - 28px), var(--max-width));
+      }
+
+      .logo {
+        min-width: auto;
+      }
+
+      .logo-symbol {
+        width: 55px;
+        height: 55px;
+        font-size: 22px;
+      }
+
+      .logo-title {
+        font-size: 23px;
+      }
+
+      .logo-subtitle {
+        font-size: 7px;
+        letter-spacing: 2.3px;
+      }
+
+      .page-hero {
+        padding: 75px 0;
+      }
+
+      .page-hero h1 {
+        font-size: 39px;
+      }
+
+      .page-hero p {
+        font-size: 14px;
+      }
+
+      .intro {
+        padding-top: 50px;
+      }
+
+      .solution-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .solution-card {
+        min-height: 340px;
+      }
+
+      .highlight {
+        padding: 50px 0;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .footer-bottom {
+        padding: 14px 0;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/site-header-footer.css">
+  <script src="assets/site-menu.js" defer></script>
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+
+  <header class="lf-site-header">
+    <div class="lf-site-container lf-header-inner">
+      <a class="lf-brand" href="index.html" aria-label="LF HUB — Página inicial">
+        <span class="lf-brand-symbol" aria-hidden="true"><span>LF</span></span>
+        <span class="lf-brand-wordmark" aria-hidden="true">
+          <span class="lf-brand-title">LF <strong>HUB</strong></span>
+          <span class="lf-brand-subtitle">INTERMEDIAÇÃO</span>
+        </span>
+      </a>
+      <button class="lf-menu-toggle" type="button" aria-label="Menu principal" aria-controls="navegacao" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+      <nav class="lf-nav" id="navegacao" aria-label="Navegação principal">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="solucoes.html" aria-current="page">Soluções</a>
+        <a href="parceiros.html">Seja um parceiro</a>
+        <a href="contato.html">Contato</a>
+        <a class="lf-contact-button" href="https://wa.me/5511992007886"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- APRESENTAÇÃO -->
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="eyebrow">Nossas soluções</div>
+
+        <h1>
+          Alternativas financeiras
+          para impulsionar
+          <span>seu negócio.</span>
+        </h1>
+
+        <p>
+          Cada empresa possui necessidades e desafios próprios.
+          Por isso, conectamos negócios a alternativas financeiras
+          e parceiros especializados, buscando soluções alinhadas
+          à realidade de cada operação.
+        </p>
+
+        <a href="contato.html" class="hero-button">
+          Encontre sua solução
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRODUÇÃO -->
+
+  <section class="intro">
+    <div class="container">
+
+      <div class="section-eyebrow">Conheça nosso portfólio</div>
+
+      <h2 class="section-title">
+        Soluções pensadas para diferentes
+        momentos da sua empresa.
+      </h2>
+
+      <div class="title-line"></div>
+
+      <p class="intro-description">
+        Atuamos na intermediação e estruturação de alternativas
+        financeiras por meio de parceiros especializados,
+        aproximando empresas das soluções mais adequadas
+        às suas necessidades.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- SOLUÇÕES -->
+
+  <section class="solutions">
+    <div class="container">
+
+      <div class="solution-grid">
+
+        <!-- 01 -->
+
+        <article class="solution-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+
+          <div class="card-number">SOLUÇÃO 01</div>
+
+          <h3>Estruturação de Operações Financeiras</h3>
+
+          <p>
+            Conectamos empresas a parceiros especializados em
+            Fomento Mercantil, Securitização e Fundos de Investimento
+            em Direitos Creditórios (FIDC).
+          </p>
+
+          <a href="antecipacao-recebiveis.html" class="card-link">
+            Saiba mais
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- 02 -->
+
+        <article class="solution-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-house"></i>
+          </div>
+
+          <div class="card-number">SOLUÇÃO 02</div>
+
+          <h3>Home Equity</h3>
+
+          <p>
+            Alternativas de crédito com imóvel em garantia,
+            permitindo avaliar possibilidades de acesso a recursos
+            conforme o perfil e a necessidade do cliente.
+          </p>
+
+          <a href="home-equity.html" class="card-link">
+            Saiba mais
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <!-- 03 -->
+
+        <article class="solution-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+          </div>
+
+          <div class="card-number">SOLUÇÃO 03</div>
+
+          <h3>Contas e Soluções Transacionais</h3>
+
+          <p>
+            <strong>Conta de Livre Movimentação</strong> para as transações do dia a dia
+            e <strong>Conta Escrow</strong> para recursos vinculados a operações específicas.
+            As modalidades podem ser contratadas separadamente ou usadas de forma complementar.
+          </p>
+
+          <a href="contas.html" class="card-link">
+            Saiba mais
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIFERENCIAL -->
+
+  <section class="highlight">
+    <div class="container highlight-content">
+
+      <div>
+        <div class="section-eyebrow">LF HUB | Intermediação Financeira</div>
+
+        <h2>
+          Mais do que apresentar produtos,
+          <span>conectamos oportunidades.</span>
+        </h2>
+
+        <p>
+          Nosso trabalho começa pela compreensão das necessidades
+          de cada empresa. A partir disso, buscamos alternativas
+          e parceiros que possam atender às características
+          de cada operação.
+        </p>
+      </div>
+
+      <div class="highlight-points">
+
+        <div class="highlight-point">
+          <i class="fa-solid fa-bullseye"></i>
+          Análise das necessidades de cada negócio
+        </div>
+
+        <div class="highlight-point">
+          <i class="fa-solid fa-handshake"></i>
+          Conexão com parceiros especializados
+        </div>
+
+        <div class="highlight-point">
+          <i class="fa-solid fa-diagram-project"></i>
+          Alternativas alinhadas a cada operação
+        </div>
+
+        <div class="highlight-point">
+          <i class="fa-solid fa-comments"></i>
+          Atendimento próximo e consultivo
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CHAMADA PARA CONTATO -->
+
+  <section class="cta">
+    <div class="container">
+
+      <div class="section-eyebrow">Vamos conversar?</div>
+
+      <h2>
+        Sua empresa precisa de uma solução financeira?
+      </h2>
+
+      <p>
+        Conte com a LF HUB para avaliar possibilidades e encontrar
+        alternativas alinhadas aos objetivos do seu negócio.
+      </p>
+
+      <a href="contato.html" class="hero-button">
+        Fale com nossa equipe
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+
+  <footer class="lf-site-footer">
+    <div class="lf-site-container lf-footer-grid">
+      <div class="lf-footer-about">
+        <a class="lf-brand" href="index.html" aria-label="LF HUB — Página inicial">
+          <span class="lf-brand-symbol" aria-hidden="true"><span>LF</span></span>
+          <span class="lf-brand-wordmark" aria-hidden="true">
+            <span class="lf-brand-title">LF <strong>HUB</strong></span>
+            <span class="lf-brand-subtitle">INTERMEDIAÇÃO</span>
+          </span>
+        </a>
+        <p><strong>LF HUB INTERMEDIAÇÃO LTDA.</strong><br>Conectamos empresas às melhores soluções financeiras, com segurança, agilidade e relacionamento próximo.</p>
+      </div>
+      <nav aria-labelledby="footer-uteis">
+        <h3 id="footer-uteis">Links úteis</h3>
+        <ul class="lf-footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="sobre.html">Sobre nós</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="solucoes.html">Soluções</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="parceiros.html">Seja um parceiro</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-institucional">
+        <h3 id="footer-institucional">Institucional</h3>
+        <ul class="lf-footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="contato.html">Contato</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="politica-privacidade.html">Privacidade</a></li>
+        </ul>
+      </nav>
+      <div class="lf-footer-contact">
+        <h3>Fale conosco</h3>
+        <p><i class="fa-solid fa-globe" aria-hidden="true"></i><span>lfintermediacao.com.br</span></p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:contato@lfintermediacao.com.br">contato@lfintermediacao.com.br</a></p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=Alameda+Terracota+185+Sao+Caetano+do+Sul+SP+Brasil" target="_blank" rel="noopener noreferrer">Alameda Terracota, 185<br>Sala 626 - São Caetano do Sul / SP <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/5511992007886">+55 (11) 99200-7886</a></p>
+      </div>
+    </div>
+    <div class="lf-site-container lf-footer-bottom">
+      <span>© 2024 LF HUB INTERMEDIAÇÃO LTDA. Todos os direitos reservados.</span>
+      <a href="politica-privacidade.html">Política de Privacidade</a>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/5511992007886"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp"
+    title="Fale conosco pelo WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- MENU MOBILE -->
+
+  
+</body>
+</html>

@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça as possibilidades de parceria comercial e estratégica com a LF HUB.">
+  <title>Seja um parceiro | LF HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    :root {
+      --navy:#001326; --panel:#061d34; --gold:#d6a342; --paper:#f8f8f7;
+      --muted:#c4d0dc; --ink:#10253a; --border:#30465c; --ochre:#795310;
+    }
+    *, *::before, *::after { box-sizing:border-box; }
+    [hidden] { display:none !important; }
+    html { scroll-behavior:smooth; scroll-padding-top:1rem; }
+    body { margin:0; background:var(--navy); color:var(--paper); font-family:Montserrat, sans-serif; line-height:1.65; }
+    :focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    a { color:inherit; }
+    button, input, select, textarea { font:inherit; }
+    button { cursor:pointer; }
+    img { display:block; width:100%; height:auto; }
+    h1, h2, h3, p { margin:0; }
+    h1, h2, h3 { line-height:1.15; text-wrap:balance; }
+    h1 { font-size:clamp(2.1rem, 5vw, 4.5rem); max-width:21ch; }
+    h2 { font-size:clamp(1.75rem, 3.6vw, 3.25rem); }
+    h3 { font-size:clamp(1rem, 2vw, 1.35rem); }
+    p + p { margin-top:.85rem; }
+    .wrap { width:min(74rem, calc(100% - 2.5rem)); margin-inline:auto; }
+    .section { padding-block:clamp(3.5rem, 7vw, 6.75rem); }
+    .light { background:var(--paper); color:var(--ink); }
+    .dark { background:var(--navy); color:var(--paper); }
+    .heading { text-align:center; max-width:50rem; margin:0 auto 2.3rem; }
+    .eyebrow { color:var(--gold); font-size:.73rem; letter-spacing:.16em; font-weight:800; margin-bottom:.75rem; }
+    .light .eyebrow, .light .accent { color:var(--ochre); }
+    .accent { color:var(--gold); }
+    .intro { margin-top:1rem; color:var(--muted); }
+    .light .intro { color:#455669; }
+    .actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.6rem; }
+    .button { display:inline-flex; justify-content:center; align-items:center; gap:.6rem; min-height:3rem; padding:.65rem 1.15rem; border:1px solid transparent; border-radius:.6rem; text-decoration:none; font-size:.88rem; font-weight:800; text-align:center; transition:background-color .2s, border-color .2s, color .2s; }
+    .primary { background:var(--gold); color:#0b1622; }
+    .primary:hover { background:#ebbc60; }
+    .secondary { color:var(--gold); border-color:#98783d; background:transparent; }
+    .secondary:hover { background:#d6a3421c; }
+    .navy-button { background:var(--navy); color:var(--paper); }
+    .navy-button:hover { background:#123450; }
+    .skip { position:fixed; top:.5rem; left:.5rem; z-index:8; background:var(--paper); color:var(--navy); padding:.6rem; transform:translateY(-200%); }
+    .skip:focus { transform:none; }
+    .site-container { width:min(calc(100% - 40px), 1280px); margin-inline:auto; }
+    .site-header, .site-footer { --site-gold-light:#e3b55c; color:#fff; }
+    .site-header a, .site-footer a { text-decoration:none; }
+    .site-header { position:relative; z-index:4; display:flex; align-items:center; min-height:110px; background:var(--navy); border-bottom:1px solid #ffffff14; line-height:1.6; }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; gap:35px; }
+    .brand { display:inline-flex; align-items:center; gap:15px; color:#fff; }
+    .site-header .brand { min-width:255px; }
+    .brand-symbol { position:relative; display:grid; place-items:center; flex:none; width:68px; height:68px; border:3px solid var(--gold); border-radius:50%; font-size:27px; font-style:italic; font-weight:800; transform:skew(-4deg); }
+    .brand-symbol::before { content:""; position:absolute; width:30px; height:3px; left:11px; top:31px; background:#fff; transform:rotate(-13deg); }
+    .brand-symbol span { position:relative; }
+    .brand-wordmark { display:grid; line-height:1; }
+    .brand-title { font-size:31px; letter-spacing:2px; }
+    .brand-title strong { color:var(--gold); }
+    .brand-subtitle { margin-top:9px; color:#ffffffc7; font-size:9px; font-weight:600; letter-spacing:4px; }
+    .nav { display:flex; gap:32px; align-items:center; }
+    .nav a { position:relative; color:#fff; font-size:12px; font-weight:600; text-transform:uppercase; transition:color .25s; }
+    .nav a:not(.contact-button)::after { content:""; position:absolute; left:0; bottom:-13px; width:0; height:2px; background:var(--gold); transition:width .25s; }
+    .nav a:hover, .nav [aria-current] { color:var(--site-gold-light); }
+    .nav a:hover::after, .nav [aria-current]::after { width:100%; }
+    .nav .contact-button { display:inline-flex; align-items:center; gap:9px; padding:15px 21px; background:linear-gradient(135deg, var(--gold), #bc8526); color:#151100; border-radius:4px; box-shadow:0 7px 20px #d39d3640; }
+    .nav .contact-button:is(:hover, :focus-visible) { background:var(--site-gold-light); color:#151100; }
+    .menu-toggle { display:none; border:0; background:transparent; color:#fff; font-size:28px; }
+    .hero {
+      --hero-overlay:linear-gradient(90deg, #001326f5, #001326df 46%, #00132685 73%, #00132635);
+      display:grid;
+      align-items:center;
+      min-height:clamp(32rem, 42vw, 43rem);
+      padding-block:clamp(3rem, 6vw, 6rem);
+      background-image:var(--hero-overlay), url("assets/images/hero-parcerias-fundo.jpg");
+      background-position:center;
+      background-size:cover;
+    }
+    .hero-copy { max-width:47rem; }
+    .hero .secondary { background:#001326c9; }
+    .hero .secondary:hover { background:#173047; }
+    @media (max-width:62rem) {
+      .hero {
+        --hero-overlay:linear-gradient(90deg, #001326f0, #001326c9);
+      }
+    }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.4rem, 5vw, 4rem); align-items:center; }
+    .vision-photo { aspect-ratio:4/4.5; object-fit:cover; border-radius:1rem; max-height:33rem; }
+    .values { display:grid; grid-template-columns:repeat(3, 1fr); gap:.8rem; list-style:none; padding:1.25rem 0 0; margin:1.8rem 0 0; border-top:1px solid #b5a57d55; text-align:center; }
+    .values li, .features li { display:grid; justify-items:center; align-content:center; gap:.6rem; font-size:.84rem; font-weight:700; }
+    .values i, .features i, .model i { color:var(--gold); font-size:1.25rem; }
+    .light .values i { color:var(--ochre); }
+    .models { display:grid; grid-template-columns:repeat(2, 1fr); gap:1rem; }
+    .model { overflow:hidden; border:1px solid var(--border); border-radius:1rem; background:var(--panel); }
+    .model img { aspect-ratio:16/8; object-fit:cover; }
+    .model-copy { padding:clamp(1rem, 3vw, 2rem); }
+    .model h3 { margin-top:.65rem; }
+    .checks { list-style:none; padding:0; margin:1rem 0 0; color:var(--muted); font-size:.92rem; }
+    .checks li { position:relative; padding-left:1.55rem; margin-top:.45rem; }
+    .checks li::before { content:"✓"; color:var(--gold); position:absolute; left:0; font-weight:800; }
+    .closing { text-align:center; margin-top:1.5rem; }
+    .carousel { position:relative; }
+    .track { display:grid; grid-auto-flow:column; grid-auto-columns:32%; gap:1rem; margin:0; padding:0 0 .85rem; list-style:none; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-color:#8b6a34 #e3e4e5; }
+    .track > li { scroll-snap-align:start; }
+    .track img { aspect-ratio:4/4.6; object-fit:cover; border-radius:.8rem; }
+    .track h3 { font-size:1rem; margin-top:.72rem; }
+    .carousel-controls { position:absolute; inset:0 .55rem auto; top:39%; display:flex; justify-content:space-between; pointer-events:none; }
+    .carousel-controls button { pointer-events:auto; display:grid; place-items:center; width:2.75rem; height:2.75rem; border-radius:50%; border:1px solid #bec8d1; background:var(--paper); color:var(--navy); box-shadow:0 .25rem 1rem #00132630; }
+    .carousel-controls button[aria-disabled="true"] { opacity:.35; cursor:default; }
+    .carousel-call { margin-top:1.8rem; padding-top:1.8rem; border-top:1px solid #d8dce1; text-align:center; }
+    .carousel-call p { margin:.75rem auto 1rem; max-width:55rem; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; list-style:none; padding:0; margin:0; }
+    .features li { min-height:6.25rem; padding:.8rem; text-align:center; border-radius:.7rem; border:1px solid var(--border); background:var(--panel); }
+    .reach { background:#071a2d; }
+    .map { position:relative; overflow:hidden; isolation:isolate; border-radius:1rem; background:radial-gradient(ellipse at 60% 0%, #241236, #0b0618 68%); aspect-ratio:3/1; max-width:61rem; margin-inline:auto; }
+    .map-art {
+      position:absolute; height:110%; aspect-ratio:1672/941; top:-5%; right:2.5%;
+      background:url("assets/images/mapa-brasil.jpg") center / contain no-repeat;
+      mask-image:linear-gradient(to right, transparent, #000 25%, #000 95%, transparent);
+    }
+    .map-glow, .map-shade, .map-interior, .map-points { position:absolute; inset:0; pointer-events:none; }
+    .map-shade { display:none; background:#12091c; }
+    .map-interior { display:none; filter:blur(5px); }
+    .map-interior::before {
+      content:""; position:absolute; inset:0; background:#160b24;
+      clip-path:polygon(47% 32%, 50% 28%, 51% 18%, 57% 16%, 61% 9%, 67% 14%, 72% 12%, 75% 19%, 82% 24%, 89% 29%, 92% 35%, 89% 42%, 86% 49%, 86% 57%, 82% 67%, 79% 74%, 75% 81%, 72% 87%, 68% 89%, 67% 84%, 70% 75%, 64% 66%, 63% 58%, 59% 51%, 58% 42%, 54% 39%, 49% 42%, 47% 37%);
+    }
+    .map-glow { background:inherit; mask-image:linear-gradient(to right, transparent 44%, black 56%); mix-blend-mode:screen; opacity:0; }
+    .map-points { opacity:0; }
+    .map-points i { position:absolute; width:clamp(2px, .4vw, 5px); aspect-ratio:1; transform:translate(-50%, -50%); border-radius:50%; background:#fff5bc; box-shadow:0 0 12px 4px #ffc440; }
+    .map-brand { position:absolute; top:50%; left:7%; width:34%; transform:translateY(-50%); display:grid; gap:clamp(.3rem, 1.25vw, 1.05rem); justify-items:center; mix-blend-mode:screen; }
+    .map-brand img { width:120%; max-width:none; margin:-4% -10%; filter:contrast(1.5); }
+    .map-rule { position:relative; width:93%; height:2px; background:linear-gradient(90deg, transparent, #fca130 35%, #fff3ad 50%, #fca130 65%, transparent); }
+    .map-rule::after {
+      content:""; position:absolute; inset:-.6rem 10%; pointer-events:none;
+      background:radial-gradient(ellipse at center, #fff4b6 4%, #ffac40 11%, #ff900469 24%, transparent 54%);
+    }
+    .map-partner { position:relative; width:100%; padding:clamp(.25rem, 1vw, .8rem) .2rem; text-align:center; transform:translateX(5%); }
+    .map-partner::before {
+      content:""; position:absolute; inset:0; padding:1px; border-radius:clamp(.35rem, 1vw, .8rem);
+      background:conic-gradient(from 77deg, #ffc151 var(--map-frame-sweep), transparent 0 180deg, #ffc151 180deg calc(180deg + var(--map-frame-sweep)), transparent 0);
+      mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask-composite:exclude;
+      transform:skewX(-13deg); box-shadow:0 0 .65rem #ff9f322c;
+    }
+    .map-partner::after {
+      content:""; position:absolute; inset:-.5rem; pointer-events:none;
+      transform:skewX(-13deg);
+      background:radial-gradient(ellipse at center, #fff9c8 5%, #ffa522b8 18%, transparent 67%) right top / 15% 26% no-repeat,
+        radial-gradient(ellipse at center, #fff9c8 5%, #ffa522b8 18%, transparent 67%) left bottom / 15% 26% no-repeat;
+    }
+    .map-partner strong { display:block; color:var(--paper); font-size:clamp(.6rem, 2.3vw, 1.9rem); line-height:1.05; font-weight:800; }
+    .map-partner strong span { display:block; margin-top:.2em; color:var(--gold); font-size:.76em; letter-spacing:.42em; padding-left:.42em; }
+    .map:is(.animation-ready, .is-animated) .map-shade { display:block; animation:mapShade 1.05s both; }
+    .map:is(.animation-ready, .is-animated) .map-interior { display:block; animation:mapInterior .8s .2s both; }
+    .map:is(.animation-ready, .is-animated) .map-points { animation:mapPoints .9s .2s both; }
+    .map:is(.animation-ready, .is-animated) .map-glow { animation:mapGlow .8s .25s both, pulse 4s 3.8s infinite alternate; }
+    .map:is(.animation-ready, .is-animated) .map-brand img { animation:mapLogo .65s 1.25s both; }
+    .map:is(.animation-ready, .is-animated) .map-rule { animation:rule .5s 2.15s both; }
+    .map:is(.animation-ready, .is-animated) .map-partner::before { animation:mapFrame .65s 2.65s linear both; }
+    .map:is(.animation-ready, .is-animated) .map-partner::after { animation:mapPoints .4s 3.15s both; }
+    .map:is(.animation-ready, .is-animated) .map-partner strong { animation:appear .5s 3.15s both; }
+    @property --map-frame-sweep { syntax:"<angle>"; inherits:false; initial-value:180deg; }
+    @keyframes mapShade { from { opacity:.32; } to { opacity:0; } }
+    @keyframes mapInterior { from { opacity:.91; } to { opacity:0; } }
+    @keyframes mapLogo { from { opacity:0; } }
+    @keyframes mapPoints { from { opacity:0; } to { opacity:.9; } }
+    @keyframes mapGlow { to { opacity:.28; } }
+    @keyframes pulse { from { opacity:.28; } to { opacity:.42; } }
+    @keyframes rule { from { transform:scaleX(0); } }
+    @keyframes mapFrame { from { --map-frame-sweep:0deg; } }
+    @keyframes appear { from { opacity:0; transform:translateY(.75rem); } }
+    @keyframes photo { from { opacity:.35; transform:scale(1.035); } }
+    .reach-copy { text-align:center; max-width:54rem; margin-inline:auto; }
+    .reach-copy .button { margin-top:1.2rem; }
+    .timeline { --step-gap:1.15rem; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--step-gap); list-style:none; padding:0; margin:0; }
+    .timeline li { position:relative; text-align:center; }
+    .timeline li:not(:last-child)::after {
+      content:""; position:absolute; top:1.5rem; left:50%; width:calc(100% + var(--step-gap)); height:1px;
+      background:var(--gold); transform-origin:left center;
+    }
+    .step-body { position:relative; z-index:1; }
+    .step-number {
+      display:grid; place-items:center; width:3.1rem; height:3.1rem; margin:0 auto .7rem;
+      border-radius:50%; background:var(--panel); border:1px solid var(--gold); color:var(--gold);
+      font-size:.92rem; font-weight:600; font-variant-numeric:tabular-nums;
+    }
+    .process.is-animated .closing .button:focus-visible { animation:none; }
+    .timeline p { font-size:.85rem; margin-top:.55rem; color:var(--muted); }
+    .process h2 span { display:block; }
+    .process h2 span + span { margin-top:.3em; }
+    .process:is(.animation-ready, .is-animated) :is(.eyebrow, h2 span, .intro, .step-body, .closing .button) {
+      animation:appear var(--duration, .65s) var(--delay, 0s) ease-out both;
+    }
+    .process:is(.animation-ready, .is-animated) .timeline li:not(:last-child)::after {
+      animation:line var(--draw-duration) var(--draw-delay) linear both;
+    }
+    [data-sequence]:not(.animation-visible) *,
+    [data-sequence]:not(.animation-visible) .map-partner::before,
+    [data-sequence]:not(.animation-visible) .map-partner::after,
+    [data-sequence]:not(.animation-visible) .timeline li::after { animation-play-state:paused !important; }
+    @keyframes line { from { scale:0 1; } }
+    .features.is-animated li { animation:appear .55s var(--delay) both; }
+    .final { background:#071a2d; }
+    .final-grid { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; gap:1.4rem clamp(1.3rem,4vw,3rem); align-items:start; }
+    .invitation { grid-column:1; }
+    .meeting { overflow:hidden; border-radius:.9rem; margin-bottom:1.25rem; }
+    .meeting img { aspect-ratio:16/9; object-fit:cover; }
+    .contact-links { grid-column:1; grid-row:2; }
+    .contact-links h3 { margin-bottom:.8rem; }
+    .contact-card { display:grid; grid-template-columns:auto 1fr auto; gap:.8rem; align-items:center; text-decoration:none; padding:.75rem; border-radius:.7rem; border:1px solid var(--border); background:linear-gradient(120deg, #102a43, var(--navy)); transition:transform .2s, border-color .2s, box-shadow .2s; margin-top:.6rem; }
+    .contact-card:hover { transform:translateY(-3px); border-color:var(--gold); box-shadow:0 .5rem 1rem #0003; }
+    .contact-card small { display:block; color:var(--muted); }
+    .contact-icon { display:grid; place-items:center; width:2.65rem; height:2.65rem; border-radius:.6rem; background:#513a19; color:#f6cd7c; transition:transform .2s; }
+    .contact-icon.green { background:#123a30; color:#82e0ad; }
+    .contact-card .arrow { color:var(--gold); transition:transform .2s; }
+    .contact-card:hover .contact-icon { transform:scale(1.08); }
+    .contact-card:hover .arrow { transform:translate(2px,-2px); }
+    .form-card { grid-column:2; grid-row:1 / span 2; background:var(--panel); padding:clamp(1rem,3vw,2rem); border:1px solid var(--border); border-radius:1rem; scroll-margin-top:1rem; }
+    .form-card h3 { font-size:clamp(1.4rem, 2.6vw, 2rem); }
+    .progress { display:grid; grid-template-columns:1fr 1fr; gap:.65rem; padding:0; margin:1.25rem 0; list-style:none; }
+    .progress li { border-top:3px solid var(--border); color:var(--muted); padding-top:.35rem; font-size:.78rem; font-weight:700; }
+    .progress .complete, .progress [aria-current] { border-color:var(--gold); color:var(--gold); }
+    .form-fields { display:grid; gap:.85rem; margin:0; border:0; padding:0; min-width:0; }
+    .form-fields legend { margin-bottom:.8rem; padding:0; font-weight:800; }
+    .form-fields label { display:grid; gap:.3rem; font-size:.84rem; font-weight:600; }
+    .form-fields input:not([type=checkbox]), .form-fields select, .form-fields textarea { width:100%; min-width:0; border:1px solid #597086; border-radius:.55rem; min-height:2.7rem; padding:.55rem .7rem; background:var(--navy); color:var(--paper); color-scheme:dark; font-size:1rem; }
+    .form-fields textarea { resize:vertical; }
+    .form-fields small { color:var(--muted); font-size:.75rem; }
+    .conditional, .location { display:grid; gap:.85rem; }
+    .location { grid-template-columns:1fr 1fr; }
+    .form-fields .consent { display:flex; align-items:flex-start; gap:.55rem; }
+    .consent input { accent-color:var(--gold); margin-top:.23rem; width:1rem; height:1rem; flex:none; }
+    .form-fields .primary { width:100%; }
+    .confidentiality, .form-status { margin-top:1rem; color:var(--muted); font-size:.8rem; }
+    .confidentiality i { color:var(--gold); margin-right:.3rem; }
+    .form-status:empty { margin:0; }
+    .form-status:not(:empty) { border:1px solid #ac854a; background:#362c22; color:#fff0d1; border-radius:.55rem; padding:.75rem; }
+    .final.is-animated .meeting img { animation:photo .7s both; }
+    .final.is-animated .invitation-copy { animation:appear .55s .2s both; }
+    .final.is-animated .form-card { animation:appear .55s .4s both; }
+    .final.is-animated .contact-links { animation:appear .55s .6s both; }
+    .signature { margin:2rem 0 0; text-align:center; color:var(--gold); font-weight:800; }
+    .site-footer { background:#000f1e; padding:75px 0 0; line-height:1.7; }
+    .footer-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:45px; padding-bottom:55px; }
+    .site-footer .brand { margin-bottom:25px; }
+    .site-footer .brand-symbol { width:62px; height:62px; font-size:25px; }
+    .site-footer .brand-symbol::before { width:27px; left:10px; top:28px; }
+    .site-footer .brand-title { font-size:29px; font-weight:500; letter-spacing:1px; line-height:1.1; }
+    .site-footer .brand-subtitle { font-size:8px; margin-top:5px; letter-spacing:3px; }
+    .footer-about p { max-width:290px; color:#ffffffa6; font-size:11px; line-height:1.9; }
+    .footer-about strong { color:#fff; }
+    .site-footer h3 { margin:0 0 24px; color:var(--site-gold-light); font-size:12px; letter-spacing:1px; text-transform:uppercase; }
+    .footer-links { list-style:none; margin:0; padding:0; }
+    .footer-links li, .footer-contact p { display:flex; align-items:baseline; gap:10px; color:#ffffffad; font-size:11px; }
+    .footer-links li { margin-bottom:13px; }
+    .footer-contact p { margin:0 0 15px; overflow-wrap:anywhere; }
+    .site-footer i { color:var(--gold); }
+    .site-footer a { transition:color .2s; }
+    .site-footer a:hover, .site-footer a:focus-visible { color:var(--site-gold-light); }
+    .footer-contact a { text-decoration:underline; text-underline-offset:.2em; }
+    .footer-bottom { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:22px 0; border-top:1px solid #ffffff1a; color:#ffffffa6; font-size:10px; }
+    .float { position:fixed; z-index:3; bottom:max(.85rem, env(safe-area-inset-bottom)); right:.85rem; width:3.2rem; height:3.2rem; display:grid; place-items:center; border-radius:50%; text-decoration:none; background:#17734b; color:white; box-shadow:0 .3rem .9rem #0005; font-size:1.6rem; }
+    @media (max-width:1100px) {
+      .nav { gap:18px; }
+      .nav a { font-size:10px; }
+      .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width:850px) {
+      .site-header { min-height:90px; }
+      .menu-toggle { display:block; min-width:44px; min-height:44px; }
+      .nav { display:none; position:absolute; top:100%; inset-inline:0; padding:25px 30px; background:var(--navy); flex-direction:column; align-items:stretch; border-top:1px solid #ffffff1f; box-shadow:0 15px 30px #0004; }
+      .nav.open { display:flex; }
+      .nav a { padding:9px 0; font-size:12px; }
+      .nav a::after { display:none; }
+      .nav .contact-button { justify-content:center; padding:15px; }
+    }
+    @media (max-width:600px) {
+      .site-container { width:calc(100% - 28px); }
+      .header-inner { gap:15px; }
+      .site-header .brand { min-width:0; }
+      .site-header .brand-symbol { width:55px; height:55px; font-size:22px; }
+      .site-header .brand-symbol::before { width:24px; top:24px; left:9px; }
+      .site-header .brand-title { font-size:23px; }
+      .site-header .brand-subtitle { font-size:7px; letter-spacing:2.3px; }
+      .site-footer { padding-top:45px; }
+      .footer-grid { grid-template-columns:1fr; gap:28px; padding-bottom:30px; }
+      .footer-bottom { padding:18px 0 4.25rem; flex-direction:column; text-align:center; }
+    }
+    @media (max-width:46rem) {
+      .split, .models, .final-grid { grid-template-columns:1fr; }
+      .final-grid { grid-template-rows:auto; }
+      .invitation, .form-card, .contact-links { grid-column:1; grid-row:auto; }
+      .vision-photo { aspect-ratio:4/3; object-position:center 45%; }
+      .track { grid-auto-columns:72%; }
+      .features { grid-template-columns:repeat(2,1fr); }
+      .timeline { --step-gap:1.4rem; grid-template-columns:1fr; }
+      .timeline li:not(:last-child)::after {
+        left:1.5rem; width:1px; height:calc(100% + var(--step-gap)); transform-origin:center top;
+      }
+      .process:is(.animation-ready, .is-animated) .timeline li:not(:last-child)::after { animation-name:line-vertical; }
+      @keyframes line-vertical { from { scale:1 0; } }
+      .timeline li { text-align:left; }
+      .step-body { min-height:3.1rem; padding-left:4rem; }
+      .step-number { position:absolute; left:0; top:0; }
+    }
+    @media (max-width:24rem) {
+      .wrap { width:calc(100% - 1.5rem); }
+      .location { grid-template-columns:1fr; }
+      .values li { font-size:.75rem; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+      .map:is(.animation-ready, .is-animated) :is(.map-shade, .map-interior) { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="site-container header-inner">
+      <a class="brand" href="index.html" aria-label="LF HUB — Página inicial">
+        <span class="brand-symbol" aria-hidden="true"><span>LF</span></span>
+        <span class="brand-wordmark" aria-hidden="true">
+          <span class="brand-title">LF <strong>HUB</strong></span>
+          <span class="brand-subtitle">INTERMEDIAÇÃO</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Menu principal" aria-controls="navegacao" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+      <nav class="nav" id="navegacao" aria-label="Navegação principal">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="solucoes.html">Soluções</a>
+        <a href="parceiros.html" aria-current="page">Seja um parceiro</a>
+        <a href="contato.html">Contato</a>
+        <a class="contact-button" href="https://wa.me/5511992007886"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero dark" aria-labelledby="abertura">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">PARCERIAS ESTRATÉGICAS</p>
+          <h1 id="abertura">Grandes negócios começam com <span class="accent">grandes conexões</span>.</h1>
+          <p class="intro">Acreditamos que o crescimento é construído por meio de relacionamentos estratégicos. Conectamos profissionais, empresas e instituições para desenvolver novas oportunidades, ampliar possibilidades e construir negócios em conjunto.</p>
+          <p>Faça parte dessa conexão com a LF HUB.</p>
+          <div class="actions">
+            <a class="button primary" href="#formulario">Seja nosso parceiro</a>
+            <a class="button secondary" href="#modelos">Conheça nossas parcerias</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section light" aria-labelledby="visao">
+      <div class="wrap">
+        <div class="split">
+          <img class="vision-photo" src="assets/images/nossa-visao.jpg" width="2730" height="4096" alt="Profissionais reunidos em uma mesa de trabalho" loading="lazy" decoding="async">
+          <div>
+            <p class="eyebrow">NOSSA VISÃO</p>
+            <h2 id="visao">Mais do que parcerias, construímos conexões de valor.</h2>
+            <p class="intro">Acreditamos que grandes oportunidades surgem da união de diferentes experiências, competências e visões de mercado.</p>
+            <p>Na LF HUB, buscamos construir relacionamentos que vão além de uma oportunidade comercial, conectando profissionais, empresas e instituições com o propósito de desenvolver negócios em conjunto.</p>
+            <p>Valorizamos a confiança, a transparência e o alinhamento estratégico como fundamentos para relações sólidas e duradouras.</p>
+          </div>
+        </div>
+        <ul class="values">
+          <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>Confiança</li>
+          <li><i class="fa-regular fa-eye" aria-hidden="true"></i>Transparência</li>
+          <li><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>Crescimento conjunto</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section dark" id="modelos" aria-labelledby="modelos-titulo">
+      <div class="wrap">
+        <div class="heading">
+          <p class="eyebrow">POSSIBILIDADES DE ATUAÇÃO</p>
+          <h2 id="modelos-titulo">Diferentes caminhos. <span class="accent">Novas oportunidades.</span></h2>
+          <p class="intro">Construímos parcerias que respeitam as particularidades de cada negócio, conectando competências e interesses para desenvolver oportunidades em conjunto.</p>
+        </div>
+        <div class="models">
+          <article class="model">
+            <img src="assets/images/parceria-comercial.jpg" width="3344" height="1882" alt="" loading="lazy" decoding="async">
+            <div class="model-copy">
+              <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+              <h3>Parceria comercial</h3>
+              <p class="intro">Conectamos profissionais e empresas que desejam ampliar suas possibilidades de atuação, oferecendo soluções financeiras alinhadas às necessidades de seus clientes.</p>
+              <ul class="checks">
+                <li>Indicação de oportunidades comerciais.</li>
+                <li>Ampliação das soluções oferecidas aos clientes.</li>
+                <li>Desenvolvimento conjunto de negócios.</li>
+                <li>Flexibilidade no modelo de atuação.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="model">
+            <img src="assets/images/parceria-estrategica.jpg" width="4096" height="2304" alt="" loading="lazy" decoding="async">
+            <div class="model-copy">
+              <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+              <h3>Parceria estratégica</h3>
+              <p class="intro">Buscamos empresas e instituições que compartilhem nossa visão de crescimento e desejem construir novas possibilidades de atuação no mercado financeiro.</p>
+              <ul class="checks">
+                <li>Ampliação do portfólio de soluções.</li>
+                <li>Integração de competências complementares.</li>
+                <li>Desenvolvimento de novos negócios.</li>
+                <li>Relacionamentos institucionais de longo prazo.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <p class="closing intro">Cada parceria é avaliada individualmente, considerando o perfil, os objetivos e as possibilidades de atuação conjunta.</p>
+      </div>
+    </section>
+    <section class="section light" aria-labelledby="perfis">
+      <div class="wrap">
+        <div class="heading">
+          <p class="eyebrow">NOSSA REDE DE RELACIONAMENTOS</p>
+          <h2 id="perfis">Diferentes experiências. Um propósito em comum.</h2>
+          <p class="intro">Buscamos profissionais, empresas e instituições que enxergam nas conexões estratégicas uma oportunidade de ampliar possibilidades e desenvolver novos negócios.</p>
+        </div>
+        <div class="carousel">
+          <ul class="track" id="perfis-lista" tabindex="0" aria-label="Perfis de parceiros">
+            <li><img src="assets/images/carrossel/contador.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async"><h3>Contadores e escritórios contábeis</h3></li>
+            <li><img src="assets/images/carrossel/empresario.jpg" width="1536" height="1024" alt="" loading="lazy" decoding="async"><h3>Empresários e empreendedores</h3></li>
+            <li><img src="assets/images/carrossel/consultor.jpg" width="1254" height="1254" alt="" loading="lazy" decoding="async"><h3>Consultores e assessores</h3></li>
+            <li><img src="assets/images/carrossel/agente-comercial.jpg" width="1483" height="1061" alt="" loading="lazy" decoding="async"><h3>Agentes comerciais e intermediadores</h3></li>
+            <li><img src="assets/images/carrossel/instituicao-financeira.jpg" width="1444" height="1089" alt="" loading="lazy" decoding="async"><h3>Instituições financeiras</h3></li>
+            <li><img src="assets/images/carrossel/solucoes-complementares.jpg" width="1536" height="1024" alt="" loading="lazy" decoding="async"><h3>Empresas de soluções complementares</h3></li>
+          </ul>
+          <div class="carousel-controls" hidden>
+            <button type="button" aria-label="Perfil anterior" aria-controls="perfis-lista"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <button type="button" aria-label="Próximo perfil" aria-controls="perfis-lista"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="carousel-call">
+          <h3>Sua atuação é diferente?</h3>
+          <p>Estamos abertos a conhecer novos perfis, propostas e modelos de parceria. Acreditamos que boas oportunidades também surgem de conexões inesperadas.</p>
+          <a class="button navy-button" href="#formulario">Apresente sua proposta de parceria</a>
+        </div>
+      </div>
+    </section>
+    <section class="section dark" aria-labelledby="diferenciais">
+      <div class="wrap">
+        <div class="heading">
+          <p class="eyebrow">NOSSO DIFERENCIAL</p>
+          <h2 id="diferenciais">O valor de estar conectado às oportunidades certas.</h2>
+          <p class="intro">Unimos relacionamento, conhecimento de mercado e diversidade de soluções para construir novas possibilidades de negócios.</p>
+        </div>
+        <ul class="features" data-animate>
+          <li style="--delay:0s"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i>Conexões estratégicas.</li>
+          <li style="--delay:.07s"><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Diversidade de soluções.</li>
+          <li style="--delay:.14s"><i class="fa-solid fa-arrows-split-up-and-left" aria-hidden="true"></i>Flexibilidade comercial.</li>
+          <li style="--delay:.21s"><i class="fa-regular fa-eye" aria-hidden="true"></i>Transparência nas relações.</li>
+          <li style="--delay:.28s"><i class="fa-regular fa-comments" aria-hidden="true"></i>Relacionamento próximo.</li>
+          <li style="--delay:.35s"><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>Visão de longo prazo.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section reach" aria-labelledby="abrangencia">
+      <div class="wrap">
+        <div class="heading">
+          <p class="eyebrow">CONEXÕES SEM FRONTEIRAS</p>
+          <h2 id="abrangencia">Grandes oportunidades não têm fronteiras.</h2>
+        </div>
+        <div class="map" data-sequence role="img" aria-label="LF HUB e Sua marca aqui ao lado de um mapa ilustrativo do Brasil">
+          <div class="map-art" aria-hidden="true">
+            <div class="map-shade"></div>
+            <div class="map-interior"></div>
+            <div class="map-glow"></div>
+            <div class="map-points">
+              <i style="left:61.4%;top:12%"></i><i style="left:72.9%;top:9.3%"></i>
+              <i style="left:62.3%;top:25.2%"></i><i style="left:76.7%;top:30.7%"></i>
+              <i style="left:88.3%;top:26.9%"></i><i style="left:86.3%;top:39.5%"></i>
+              <i style="left:77%;top:53%"></i><i style="left:78.5%;top:70.4%"></i>
+            </div>
+          </div>
+          <div class="map-brand">
+            <img src="assets/images/logo-lfhub.png" width="3324" height="1104" alt="" loading="lazy" decoding="async">
+            <span class="map-rule"></span>
+            <div class="map-partner"><strong>SUA MARCA <span>AQUI</span></strong></div>
+          </div>
+        </div>
+        <div class="reach-copy">
+          <p class="intro">A LF HUB está aberta à construção de parcerias em todo o território nacional, conectando diferentes mercados, experiências e oportunidades de negócios.</p>
+          <p>Independentemente da sua localização, queremos conhecer sua atuação e explorar as possibilidades de crescermos juntos.</p>
+          <ul class="values">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Abrangência nacional.</li>
+            <li><i class="fa-solid fa-share-nodes" aria-hidden="true"></i>Conexões estratégicas.</li>
+            <li><i class="fa-solid fa-laptop" aria-hidden="true"></i>Relacionamento digital.</li>
+          </ul>
+          <a class="button primary" href="#formulario">Dê o primeiro passo</a>
+        </div>
+      </div>
+    </section>
+    <section class="section dark process" data-sequence aria-labelledby="processo">
+      <div class="wrap">
+        <div class="heading">
+          <p class="eyebrow">O PRIMEIRO PASSO PARA NOVAS OPORTUNIDADES</p>
+          <h2 id="processo"><span style="--delay:.45s">Conectamos propósitos.</span> <span class="accent" style="--delay:1.4s">Construímos oportunidades.</span></h2>
+          <p class="intro" style="--delay:2.35s">Conheça o caminho para construir novas oportunidades ao lado da LF HUB.</p>
+        </div>
+        <ol class="timeline">
+          <li style="--delay:3.1s; --draw-delay:3.6s; --draw-duration:.55s">
+            <div class="step-body">
+              <span class="step-number" aria-hidden="true">01</span>
+              <h3>Apresente-se</h3><p>Compartilhe suas informações, seu perfil de atuação e seu interesse em estabelecer uma parceria.</p>
+            </div>
+          </li>
+          <li style="--delay:4.15s; --draw-delay:4.35s; --draw-duration:.75s">
+            <div class="step-body">
+              <span class="step-number" aria-hidden="true">02</span>
+              <h3>Vamos conversar</h3><p>Nossa equipe entrará em contato para conhecer sua atuação, seus objetivos e suas expectativas.</p>
+            </div>
+          </li>
+          <li style="--delay:5.1s; --draw-delay:5.25s; --draw-duration:.55s">
+            <div class="step-body">
+              <span class="step-number" aria-hidden="true">03</span>
+              <h3>Alinhamento estratégico</h3><p>Avaliaremos juntos as possibilidades e o modelo de parceria mais adequado.</p>
+            </div>
+          </li>
+          <li style="--delay:5.8s">
+            <div class="step-body">
+              <span class="step-number" aria-hidden="true">04</span>
+              <h3>Construção da parceria</h3><p>Com os interesses alinhados e as condições acordadas, iniciamos a construção de novas oportunidades em conjunto.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="closing"><a class="button primary" style="--delay:6.3s" href="#formulario">Dê o primeiro passo</a></div>
+      </div>
+    </section>
+    <section class="section final" data-animate aria-labelledby="contato-titulo">
+      <div class="wrap">
+        <div class="final-grid">
+          <div class="invitation">
+            <div class="meeting"><img src="assets/images/sala-reuniao.jpg" width="1672" height="941" alt="Sala de reunião com vista para a cidade" loading="lazy" decoding="async"></div>
+            <div class="invitation-copy">
+              <p class="eyebrow">ESTAMOS ABERTOS A NOVAS CONEXÕES</p>
+              <h2 id="contato-titulo">O próximo grande negócio <span class="accent">pode começar aqui</span>.</h2>
+              <p class="intro">Tem uma proposta, uma ideia ou deseja conhecer melhor nossas possibilidades de parceria?</p>
+            </div>
+          </div>
+          <div class="form-card" id="formulario" tabindex="-1" aria-labelledby="formulario-titulo">
+            <p class="eyebrow">FAÇA PARTE DESSA CONEXÃO</p>
+            <h3 id="formulario-titulo">Vamos construir novas oportunidades juntos.</h3>
+            <p class="intro">Compartilhe um pouco sobre você e sua atuação. Queremos conhecer seu negócio e explorar as possibilidades de uma parceria com a LF HUB.</p>
+            <ol class="progress" aria-label="Etapas do formulário">
+              <li aria-current="step">01 · Sobre você</li>
+              <li>02 · Sua atuação</li>
+            </ol>
+            <noscript><p>Ative o JavaScript para preencher o formulário de parceria.</p></noscript>
+            <form id="proposta" autocomplete="on" hidden novalidate>
+              <fieldset id="sobre-voce" class="form-fields">
+                <legend tabindex="-1">Sobre você</legend>
+                <label>Nome completo<input name="nome" autocomplete="name" required maxlength="150"></label>
+                <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+                <label>Telefone/WhatsApp<input name="telefone" type="tel" autocomplete="tel-national" required maxlength="20" aria-describedby="telefone-ajuda"><small id="telefone-ajuda">Inclua o DDD.</small></label>
+                <label>Perfil de atuação
+                  <select name="perfil" required>
+                    <option value="">Selecione</option><option value="contador">Contador</option><option value="escritorio">Escritório contábil</option>
+                    <option value="empresario">Empresário ou empreendedor</option><option value="consultor">Consultor ou assessor</option>
+                    <option value="agente">Agente comercial ou intermediador</option><option value="instituicao">Instituição financeira</option>
+                    <option value="empresa">Empresa de soluções complementares</option><option value="outros">Outros</option>
+                  </select>
+                </label>
+                <label id="outro-perfil" hidden>Especifique seu perfil<input name="outroPerfil" required disabled maxlength="150"></label>
+                <label>Como você atua?
+                  <select name="atuacao" required aria-describedby="atuacao-ajuda">
+                    <option value="">Selecione</option><option value="pf">Pessoa física</option><option value="pj">Pessoa jurídica</option>
+                  </select>
+                  <small id="atuacao-ajuda" hidden>Para o perfil selecionado, a atuação deve ser como pessoa jurídica.</small>
+                </label>
+                <div class="conditional" id="dados-pj" hidden>
+                  <label>CNPJ<input name="cnpj" spellcheck="false" autocapitalize="characters" required disabled maxlength="22"></label>
+                  <label>Razão social ou nome fantasia<input name="empresa" autocomplete="organization" required disabled maxlength="180"></label>
+                  <label>Cargo ou função <small>(opcional)</small><input name="cargo" autocomplete="organization-title" disabled maxlength="120"></label>
+                </div>
+                <button class="button primary" type="button" id="continuar">Continuar</button>
+              </fieldset>
+              <fieldset id="sua-atuacao" class="form-fields" hidden disabled>
+                <legend tabindex="-1">Sua atuação</legend>
+                <label>Qual é o seu interesse de parceria?
+                  <select name="interesse" required>
+                    <option value="">Selecione</option><option value="comercial">Parceria comercial</option><option value="estrategica">Parceria estratégica</option>
+                    <option value="ambas">Ambas</option><option value="possibilidades">Gostaria de conhecer as possibilidades</option>
+                  </select>
+                </label>
+                <label>Segmento de atuação <small>(opcional)</small><input name="segmento" maxlength="150"></label>
+                <div class="location">
+                  <label>Estado <small>(opcional)</small><select name="estado" autocomplete="address-level1">
+                    <option value="">Selecione</option>
+                    <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option>
+                    <option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option>
+                    <option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option>
+                    <option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option>
+                    <option>SP</option><option>SE</option><option>TO</option>
+                  </select></label>
+                  <label>Cidade <small>(opcional)</small><input name="cidade" autocomplete="address-level2" maxlength="120"></label>
+                </div>
+                <label id="experiencia" hidden>Já atua com indicação ou intermediação de negócios? <small>(opcional)</small>
+                  <select name="experiencia" disabled><option value="">Selecione</option><option>Sim, já atuo</option><option>Estou iniciando</option><option>Ainda não, mas tenho interesse</option></select>
+                </label>
+                <label id="oferta" hidden>Quais soluções sua empresa oferece? <small>(opcional)</small><textarea name="oferta" rows="3" disabled maxlength="2000"></textarea></label>
+                <label>Site ou LinkedIn profissional <small>(opcional)</small><input name="site" type="url" autocomplete="url" placeholder="https://" maxlength="300"></label>
+                <label>Conte-nos um pouco sobre suas expectativas <small>(opcional)</small><textarea name="expectativas" rows="4" maxlength="3000"></textarea></label>
+                <label class="consent"><input name="consentimento" type="checkbox" required><span>Li a <a href="politica-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e autorizo a LF HUB a entrar em contato comigo sobre esta proposta.</span></label>
+                <div hidden><label>Deixe este campo vazio<input name="website_confirmacao" autocomplete="off" tabindex="-1"></label></div>
+                <button class="button primary" type="submit">Enviar proposta de parceria</button>
+                <button class="button secondary" type="button" id="voltar">Voltar</button>
+              </fieldset>
+              <p class="form-status" id="form-status" role="status" tabindex="-1"></p>
+            </form>
+            <p class="confidentiality"><i class="fa-solid fa-lock" aria-hidden="true"></i> Seus dados serão tratados com confidencialidade.</p>
+          </div>
+          <div class="contact-links">
+            <h3>Precisa de ajuda?</h3>
+            <a class="contact-card" href="https://wa.me/5511992007886?text=Ol%C3%A1%21%20Conheci%20a%20LF%20HUB%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20possibilidades%20de%20parceria.">
+              <span class="contact-icon green"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+              <span><strong>WhatsApp</strong><small>Converse com nossa equipe.</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-card" href="mailto:contato@lfintermediacao.com.br?subject=Interesse%20em%20parceria%20%E2%80%94%20LF%20HUB">
+              <span class="contact-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+              <span><strong>E-mail</strong><small>Envie sua mensagem.</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <p class="signature">Conectamos propósitos. Construímos oportunidades.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-container footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html" aria-label="LF HUB — Página inicial">
+          <span class="brand-symbol" aria-hidden="true"><span>LF</span></span>
+          <span class="brand-wordmark" aria-hidden="true">
+            <span class="brand-title">LF <strong>HUB</strong></span>
+            <span class="brand-subtitle">INTERMEDIAÇÃO</span>
+          </span>
+        </a>
+        <p><strong>LF HUB INTERMEDIAÇÃO LTDA.</strong><br>Conectamos empresas às melhores soluções financeiras, com segurança, agilidade e relacionamento próximo.</p>
+      </div>
+      <nav aria-labelledby="footer-uteis">
+        <h3 id="footer-uteis">Links úteis</h3>
+        <ul class="footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="sobre.html">Sobre nós</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="solucoes.html">Soluções</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="parceiros.html" aria-current="page">Seja um parceiro</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-institucional">
+        <h3 id="footer-institucional">Institucional</h3>
+        <ul class="footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="contato.html">Contato</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="politica-privacidade.html">Privacidade</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Fale conosco</h3>
+        <p><i class="fa-solid fa-globe" aria-hidden="true"></i><span>lfintermediacao.com.br</span></p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:contato@lfintermediacao.com.br">contato@lfintermediacao.com.br</a></p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=Alameda+Terracota+185+Sao+Caetano+do+Sul+SP+Brasil" target="_blank" rel="noopener noreferrer">Alameda Terracota, 185<br>Sala 626 - São Caetano do Sul / SP <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/5511992007886">+55 (11) 99200-7886</a></p>
+      </div>
+    </div>
+    <div class="site-container footer-bottom">
+      <span>© 2024 LF HUB INTERMEDIAÇÃO LTDA. Todos os direitos reservados.</span>
+      <a href="politica-privacidade.html">Política de Privacidade</a>
+    </div>
+  </footer>
+  <a class="float" href="https://wa.me/5511992007886" aria-label="Fale com a LF HUB no WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+  <script>
+    (() => {
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const menu = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav');
+      function setMenu(open) {
+        nav.classList.toggle('open', open);
+        menu.setAttribute('aria-expanded', String(open));
+      }
+      menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+      document.querySelector('.site-header').addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+          menu.focus();
+        }
+      });
+
+      const track = document.querySelector('.track');
+      const controls = document.querySelector('.carousel-controls');
+      const [previous, next] = controls.querySelectorAll('button');
+      function updateControls() {
+        previous.setAttribute("aria-disabled", String(track.scrollLeft < 2));
+        next.setAttribute("aria-disabled", String(track.scrollLeft + track.clientWidth >= track.scrollWidth - 2));
+      }
+      function moveTrack(direction) {
+        const control = direction < 0 ? previous : next;
+        if (control.getAttribute("aria-disabled") === "true") return;
+        const stride = track.children[1].offsetLeft - track.children[0].offsetLeft;
+        track.scrollBy({ left: stride * direction, behavior: motion.matches ? 'auto' : 'smooth' });
+      }
+      controls.hidden = false;
+      previous.addEventListener('click', () => moveTrack(-1));
+      next.addEventListener('click', () => moveTrack(1));
+      track.addEventListener('scroll', updateControls, { passive: true });
+      window.addEventListener('resize', updateControls);
+      track.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+          event.preventDefault();
+          moveTrack(event.key === 'ArrowLeft' ? -1 : 1);
+        }
+      });
+      updateControls();
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              if (!motion.matches) entry.target.classList.add('is-animated');
+              observer.unobserve(entry.target);
+            }
+          }
+        }, { rootMargin: '0px 0px -12% 0px' });
+        document.querySelectorAll('[data-animate]').forEach(element => observer.observe(element));
+
+        const sequences = [...document.querySelectorAll('[data-sequence]')];
+        const sequenceObserver = new IntersectionObserver(entries => {
+          for (const { target, isIntersecting, intersectionRatio } of entries) {
+            const sequence = target.closest('[data-sequence]');
+            const visible = isIntersecting && intersectionRatio >= .15 && !motion.matches;
+            sequence.classList.toggle('animation-visible', visible);
+            if (visible) sequence.classList.add('is-animated');
+          }
+        }, { threshold: .15 });
+
+        function syncSequences() {
+          sequenceObserver.disconnect();
+          for (const sequence of sequences) {
+            sequence.classList.toggle('animation-ready', !motion.matches);
+            sequence.classList.remove('is-animated', 'animation-visible');
+            if (!motion.matches) {
+              sequenceObserver.observe(sequence.querySelector('.wrap') || sequence);
+            }
+          }
+        }
+
+        syncSequences();
+        motion.addEventListener('change', syncSequences);
+      }
+
+      const form = document.querySelector('#proposta');
+      const fields = form.elements;
+      const steps = [document.querySelector('#sobre-voce'), document.querySelector('#sua-atuacao')];
+      const indicators = document.querySelectorAll('.progress li');
+      const status = document.querySelector('#form-status');
+      const formCard = document.querySelector('#formulario');
+      const organizationProfiles = new Set(['escritorio', 'instituicao', 'empresa']);
+      let current = 0;
+
+      function showFields(id, visible) {
+        const block = document.getElementById(id);
+        block.hidden = !visible;
+        block.querySelectorAll('input, select, textarea').forEach(field => {
+          field.disabled = !visible;
+          if (!visible) field.setCustomValidity('');
+        });
+      }
+
+      function syncProfile() {
+        const organization = organizationProfiles.has(fields.perfil.value);
+        fields.atuacao.options[0].disabled = organization;
+        fields.atuacao.options[1].disabled = organization;
+        if (organization) fields.atuacao.value = 'pj';
+        document.querySelector('#atuacao-ajuda').hidden = !organization;
+        showFields('outro-perfil', fields.perfil.value === 'outros');
+        showFields('dados-pj', fields.atuacao.value === 'pj');
+      }
+
+      function syncInterest() {
+        const interest = fields.interesse.value;
+        showFields('experiencia', interest === 'comercial' || interest === 'ambas');
+        showFields('oferta', interest === 'estrategica' || interest === 'ambas');
+      }
+
+      function phoneDigits(value) {
+        return value.replace(/\D/g, '').replace(/^55(?=\d{10,11}$)/, '');
+      }
+
+      function formatPhone() {
+        if (!/^[\d\s()+.-]+$/.test(fields.telefone.value)) return;
+        const digits = phoneDigits(fields.telefone.value);
+        if (!/^\d{10,11}$/.test(digits)) return;
+        const local = digits.slice(2);
+        fields.telefone.value = '(' + digits.slice(0, 2) + ') ' + local.slice(0, -4) + '-' + local.slice(-4);
+      }
+
+      function cnpjCharacters(value) {
+        return value.toUpperCase().replace(/[.\/\s-]/g, '');
+      }
+
+      function validCnpj(value) {
+        if (!/^[A-Z0-9]{12}\d{2}$/.test(value) || /^(\d)\1{13}$/.test(value)) return false;
+        // Receita Federal uses the character code minus 48 for each position.
+        for (const length of [12, 13]) {
+          let sum = 0;
+          for (let index = 0; index < length; index++) {
+            sum += (value.charCodeAt(index) - 48) * (2 + (length - 1 - index) % 8);
+          }
+          const digit = (11 - sum % 11) % 11;
+          if (Number(value[length]) !== (digit === 10 ? 0 : digit)) return false;
+        }
+        return true;
+      }
+
+      function formatCnpj() {
+        const value = cnpjCharacters(fields.cnpj.value);
+        if (!/^[A-Z0-9]{12}\d{2}$/.test(value)) return;
+        fields.cnpj.value = value.replace(/^(..)(...)(...)(....)(..)$/, '$1.$2.$3/$4-$5');
+      }
+
+      function validateStep() {
+        const inputs = steps[current].querySelectorAll('input[required], select[required]');
+        for (const field of inputs) {
+          if (field.type === 'text' && !field.disabled) field.value = field.value.trim();
+        }
+        if (current === 0) {
+          const phone = phoneDigits(fields.telefone.value);
+          const validPhone = /^[\d\s()+.-]+$/.test(fields.telefone.value) && /^[1-9]\d[2-9]\d{7,8}$/.test(phone);
+          fields.telefone.setCustomValidity(fields.telefone.value && !validPhone ? 'Informe um telefone válido com DDD.' : '');
+          if (!fields.cnpj.disabled) {
+            const value = cnpjCharacters(fields.cnpj.value);
+            fields.cnpj.setCustomValidity(value && !validCnpj(value) ? 'Informe um CNPJ válido com 14 caracteres e dois dígitos verificadores.' : '');
+          }
+        }
+        return form.reportValidity();
+      }
+
+      function showStep(index) {
+        current = index;
+        steps.forEach((step, position) => {
+          const active = index === position;
+          step.hidden = !active;
+          step.disabled = !active;
+          indicators[position].classList.toggle('complete', position < index);
+          if (active) indicators[position].setAttribute('aria-current', 'step');
+          else indicators[position].removeAttribute('aria-current');
+        });
+        status.textContent = '';
+        steps[index].querySelector('legend').focus({ preventScroll: true });
+        formCard.scrollIntoView({ block: 'start', behavior: motion.matches ? 'instant' : 'smooth' });
+      }
+
+      fields.perfil.addEventListener('change', syncProfile);
+      fields.atuacao.addEventListener('change', syncProfile);
+      fields.interesse.addEventListener('change', syncInterest);
+      fields.telefone.addEventListener('blur', formatPhone);
+      fields.cnpj.addEventListener('blur', formatCnpj);
+      document.querySelector('#continuar').addEventListener('click', () => {
+        if (validateStep()) showStep(1);
+      });
+      document.querySelector('#voltar').addEventListener('click', () => showStep(0));
+      form.addEventListener('keydown', event => {
+        if (current === 0 && event.key === 'Enter' && !event.isComposing && event.target.matches('input')) {
+          event.preventDefault();
+          if (validateStep()) showStep(1);
+        }
+      });
+
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (current !== 1 || fields.website_confirmacao.value || !validateStep()) return;
+        // A future LF Leads endpoint must enforce server-side validation, spam
+        // controls and idempotency before this form starts transmitting data.
+        status.textContent = 'O serviço de envio ainda não está disponível. Sua proposta não foi enviada.';
+        status.focus();
+      });
+
+      syncProfile();
+      syncInterest();
+      form.hidden = false;
+    })();
+  </script>
+</body>
+</html>

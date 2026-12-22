@@ -1,0 +1,594 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Política de Privacidade | LF HUB</title>
+
+  <meta name="description" content="Conheça a Política de Privacidade da LF HUB e saiba como tratamos e protegemos seus dados pessoais.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #071b35;
+      --navy-light: #102d50;
+      --gold: #c9a45c;
+      --gold-light: #e0c58c;
+      --white: #ffffff;
+      --background: #f5f7fa;
+      --text: #26364a;
+      --muted: #68778a;
+      --border: #e5e9ef;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .lf-site-footer a {
+      color: inherit;
+    }
+
+    .header {
+      background: var(--navy);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .header-content {
+      max-width: 1150px;
+      margin: auto;
+      padding: 22px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-symbol {
+      width: 43px;
+      height: 43px;
+      border: 2px solid var(--gold);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .logo-title {
+      color: white;
+      font-size: 21px;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .logo-title strong {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .logo-subtitle {
+      color: #c2cad5;
+      font-size: 9px;
+      letter-spacing: 3px;
+      margin-top: -3px;
+    }
+
+    .back-link {
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .back-link:hover {
+      color: white;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #071b35, #102d50);
+      padding: 75px 25px 85px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 350px;
+      height: 350px;
+      border: 1px solid rgba(201,164,92,0.12);
+      border-radius: 50%;
+      right: -120px;
+      top: -160px;
+    }
+
+    .hero-label {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: clamp(30px, 5vw, 43px);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: #c8d1dc;
+      font-size: 14px;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .content {
+      max-width: 950px;
+      margin: -25px auto 70px;
+      padding: 0 20px;
+      position: relative;
+    }
+
+    .policy-card {
+      background: white;
+      border-radius: 12px;
+      padding: 55px 65px;
+      box-shadow: 0 12px 40px rgba(7,27,53,0.07);
+    }
+
+    .intro {
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section {
+      margin-bottom: 32px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section h2 {
+      color: var(--navy);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section h2::before {
+      content: "";
+      width: 4px;
+      height: 23px;
+      background: var(--gold);
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .section p {
+      font-size: 13px;
+      color: #566579;
+      margin-bottom: 10px;
+    }
+
+    .section ul {
+      padding-left: 22px;
+      margin: 10px 0;
+    }
+
+    .section li {
+      color: #566579;
+      font-size: 13px;
+      margin-bottom: 7px;
+    }
+
+    .section strong {
+      color: #26364a;
+      font-weight: 700;
+    }
+
+    .contact-box {
+      background: #f5f7fa;
+      border-left: 3px solid var(--gold);
+      border-radius: 5px;
+      padding: 20px 22px;
+      margin-top: 15px;
+    }
+
+    .contact-box p {
+      margin-bottom: 5px;
+    }
+
+    .contact-box a {
+      color: var(--navy-light);
+      font-weight: 700;
+    }
+
+    .footer {
+      background: var(--navy);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .footer p {
+      color: #aeb9c7;
+      font-size: 11px;
+    }
+
+    .footer strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 700px) {
+      .header-content {
+        padding: 18px 20px;
+      }
+
+      .logo-title {
+        font-size: 18px;
+      }
+
+      .back-link {
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 60px 22px 70px;
+      }
+
+      .policy-card {
+        padding: 32px 23px;
+      }
+
+      .section h2 {
+        font-size: 15px;
+      }
+
+      .section p,
+      .section li {
+        font-size: 12px;
+      }
+
+      .content {
+        margin-bottom: 40px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/site-header-footer.css">
+  <script src="assets/site-menu.js" defer></script>
+</head>
+
+<body>
+
+  <header class="lf-site-header">
+    <div class="lf-site-container lf-header-inner">
+      <a class="lf-brand" href="index.html" aria-label="LF HUB — Página inicial">
+        <span class="lf-brand-symbol" aria-hidden="true"><span>LF</span></span>
+        <span class="lf-brand-wordmark" aria-hidden="true">
+          <span class="lf-brand-title">LF <strong>HUB</strong></span>
+          <span class="lf-brand-subtitle">INTERMEDIAÇÃO</span>
+        </span>
+      </a>
+      <button class="lf-menu-toggle" type="button" aria-label="Menu principal" aria-controls="navegacao" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+      <nav class="lf-nav" id="navegacao" aria-label="Navegação principal">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="solucoes.html">Soluções</a>
+        <a href="parceiros.html">Seja um parceiro</a>
+        <a href="contato.html">Contato</a>
+        <a class="lf-contact-button" href="https://wa.me/5511992007886"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-label">Transparência e confiança</div>
+
+    <h1>
+      Política de <span>Privacidade</span>
+    </h1>
+
+    <p>
+      Conheça como a LF HUB trata, utiliza e protege
+      os dados pessoais em suas atividades.
+    </p>
+
+  </section>
+
+  <main class="content">
+
+    <div class="policy-card">
+
+      <div class="intro">
+        A LF HUB valoriza a privacidade e a proteção dos dados pessoais.
+        Esta Política apresenta, de forma transparente, quais informações
+        podem ser tratadas em nossas atividades, para quais finalidades
+        podem ser utilizadas, em quais situações podem ser compartilhadas
+        e quais são os direitos dos titulares, nos termos da Lei Geral de
+        Proteção de Dados Pessoais (Lei nº 13.709/2018 – LGPD).
+        <br><br>
+        <strong>Última atualização: 27 de novembro de 2026.</strong>
+      </div>
+
+      <section class="section">
+        <h2>1. Quem somos</h2>
+        <p>
+          A <strong>LF HUB INTERMEDIAÇÃO LTDA.</strong>, inscrita no
+          CNPJ sob o nº <strong>50.396.964/0001-79</strong>, atua na
+          intermediação e estruturação de soluções financeiras, atendendo
+          pessoas físicas e empresas.
+        </p>
+        <p>
+          Nas atividades em que define as finalidades e os meios de
+          tratamento dos dados pessoais, a LF HUB atua como controladora,
+          observadas as circunstâncias de cada atividade.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>2. Quais dados pessoais podemos tratar</h2>
+        <p>
+          De acordo com o relacionamento mantido com a LF HUB, podemos
+          tratar dados de clientes, representantes de empresas, contatos
+          comerciais e pessoas que demonstrem interesse em nossas soluções.
+          Essas informações podem incluir:
+        </p>
+        <ul>
+          <li>Dados de identificação e contato, como nome, telefone e e-mail;</li>
+          <li>Dados profissionais e comerciais, como empresa, cargo e função;</li>
+          <li>Informações cadastrais, societárias e relacionadas à representação de empresas;</li>
+          <li>Informações financeiras e documentos necessários à avaliação de soluções, como faturamento e extratos bancários;</li>
+          <li>Informações sobre necessidades, solicitações, negociações e histórico de relacionamento.</li>
+        </ul>
+        <p>
+          Também podemos receber informações por indicação de clientes,
+          parceiros comerciais ou outras pessoas, bem como diretamente
+          dos titulares ou de empresas com as quais estejam relacionados.
+          Os documentos recebidos podem conter dados pessoais de sócios,
+          representantes legais e outras pessoas vinculadas à empresa.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>3. Para quais finalidades utilizamos os dados</h2>
+        <p>As informações poderão ser utilizadas para:</p>
+        <ul>
+          <li>Responder a contatos, solicitações e consultas;</li>
+          <li>Compreender necessidades e avaliar possibilidades de soluções financeiras;</li>
+          <li>Preparar, apresentar e acompanhar propostas e oportunidades comerciais;</li>
+          <li>Encaminhar informações e documentos a instituições parceiras, quando necessário para análises cadastrais, financeiras ou de operações;</li>
+          <li>Manter registros e histórico do relacionamento, inclusive para avaliar oportunidades futuras;</li>
+          <li>Cumprir obrigações legais e regulatórias e exercer direitos em procedimentos administrativos ou judiciais.</li>
+        </ul>
+        <p>
+          O tratamento poderá se fundamentar, conforme a situação, em
+          procedimentos preliminares relacionados a contrato ou à sua
+          execução, no legítimo interesse, no cumprimento de obrigação
+          legal ou regulatória, no exercício regular de direitos ou no
+          consentimento, quando essa for a base legal adequada. A base
+          aplicável será considerada de acordo com a finalidade e o
+          contexto de cada tratamento.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>4. Compartilhamento de informações</h2>
+        <p>
+          A LF HUB poderá compartilhar informações pertinentes com
+          instituições financeiras e parceiros envolvidos na avaliação
+          ou estruturação de soluções, incluindo bancos, securitizadoras
+          e Fundos de Investimento em Direitos Creditórios (FIDCs), quando
+          isso for necessário para:
+        </p>
+        <ul>
+          <li>Realizar análises cadastrais, financeiras e de crédito;</li>
+          <li>Avaliar a viabilidade de operações e soluções financeiras;</li>
+          <li>Preparar, encaminhar e analisar propostas;</li>
+          <li>Dar continuidade a solicitações e negociações.</li>
+        </ul>
+        <p>
+          O compartilhamento deve se limitar às informações necessárias
+          para a finalidade correspondente. As instituições que recebem
+          os dados poderão realizar tratamentos sob suas próprias
+          responsabilidades, de acordo com suas atividades e obrigações.
+          Também poderá haver acesso por prestadores de serviços que
+          apoiem atividades operacionais ou tecnológicas da LF HUB,
+          observadas as finalidades pertinentes.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>5. Armazenamento e conservação dos dados</h2>
+        <p>
+          As informações são mantidas em ambientes e sistemas utilizados
+          pela LF HUB pelo período necessário às finalidades descritas
+          nesta Política, incluindo o atendimento de solicitações, a
+          condução de negociações e a manutenção do histórico comercial
+          para eventual continuidade do relacionamento ou oportunidades
+          futuras.
+        </p>
+        <p>
+          Os dados também poderão ser conservados quando necessário para
+          cumprir obrigações legais ou regulatórias ou para o exercício
+          regular de direitos. Quando deixarem de ser necessários e não
+          houver fundamento legal para sua conservação, poderão ser
+          eliminados ou anonimizados, conforme aplicável.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>6. Cookies e tecnologias semelhantes</h2>
+        <p>
+          O site pode utilizar recursos técnicos necessários à sua
+          apresentação e funcionamento, além de carregar conteúdos e
+          funcionalidades fornecidos por serviços externos, como fontes,
+          bibliotecas e imagens. Esses serviços podem receber informações
+          técnicas da conexão, como endereço IP, tipo de navegador e
+          dados relacionados ao acesso.
+        </p>
+        <p>
+          Atualmente, a LF HUB não utiliza ferramentas próprias de análise
+          de audiência ou publicidade, como Google Analytics ou Meta Pixel.
+          Ainda assim, serviços externos incorporados ao site podem tratar
+          informações técnicas conforme suas próprias políticas e
+          configurações.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>7. Segurança das informações</h2>
+        <p>
+          A LF HUB adota medidas técnicas e organizacionais razoáveis para
+          proteger os dados pessoais contra acessos não autorizados,
+          perdas, alterações ou outras formas inadequadas de tratamento.
+          O acesso às informações é limitado às pessoas envolvidas nas
+          atividades da empresa, conforme a necessidade de utilização.
+        </p>
+        <p>
+          Apesar dos cuidados adotados, nenhum sistema ou meio de
+          transmissão e armazenamento de informações pode garantir
+          segurança absoluta.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>8. Direitos dos titulares</h2>
+        <p>
+          Nos termos da LGPD e observadas as condições legais aplicáveis,
+          os titulares podem solicitar:
+        </p>
+        <ul>
+          <li>Confirmação da existência de tratamento e acesso aos dados pessoais;</li>
+          <li>Correção de dados incompletos, inexatos ou desatualizados;</li>
+          <li>Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a legislação;</li>
+          <li>Portabilidade dos dados, quando aplicável e observada a regulamentação;</li>
+          <li>Informações sobre entidades públicas e privadas com as quais houve compartilhamento;</li>
+          <li>Informações sobre a possibilidade de não fornecer consentimento e suas consequências, quando o consentimento for solicitado;</li>
+          <li>Revogação do consentimento, quando essa for a base legal utilizada, observadas as condições legais;</li>
+          <li>Oposição a tratamento realizado com fundamento em uma das hipóteses legais previstas na LGPD, quando cabível.</li>
+        </ul>
+        <p>
+          As solicitações serão analisadas e respondidas conforme os
+          requisitos, limites e prazos previstos na legislação. Poderá
+          ser necessário confirmar a identidade do solicitante para
+          proteger os dados pessoais contra divulgação indevida.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>9. Contato e atualizações</h2>
+        <p>
+          Para dúvidas, solicitações ou assuntos relacionados à
+          privacidade e ao tratamento de dados pessoais, entre em contato
+          com a LF HUB pelo canal abaixo.
+        </p>
+        <div class="contact-box">
+          <p><strong>LF HUB INTERMEDIAÇÃO LTDA.</strong></p>
+          <p>CNPJ: 50.396.964/0001-79</p>
+          <p>
+            E-mail:
+            <a href="mailto:contato@lfhub.com.br">contato@lfhub.com.br</a>
+          </p>
+        </div>
+        <p style="margin-top: 15px;">
+          Esta Política poderá ser atualizada quando houver mudanças
+          relevantes nas atividades da empresa, nas práticas de tratamento
+          de dados pessoais ou na legislação aplicável. A versão vigente
+          ficará disponível nesta página.
+        </p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="lf-site-footer">
+    <div class="lf-site-container lf-footer-grid">
+      <div class="lf-footer-about">
+        <a class="lf-brand" href="index.html" aria-label="LF HUB — Página inicial">
+          <span class="lf-brand-symbol" aria-hidden="true"><span>LF</span></span>
+          <span class="lf-brand-wordmark" aria-hidden="true">
+            <span class="lf-brand-title">LF <strong>HUB</strong></span>
+            <span class="lf-brand-subtitle">INTERMEDIAÇÃO</span>
+          </span>
+        </a>
+        <p><strong>LF HUB INTERMEDIAÇÃO LTDA.</strong><br>Conectamos empresas às melhores soluções financeiras, com segurança, agilidade e relacionamento próximo.</p>
+      </div>
+      <nav aria-labelledby="footer-uteis">
+        <h3 id="footer-uteis">Links úteis</h3>
+        <ul class="lf-footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="sobre.html">Sobre nós</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="solucoes.html">Soluções</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="parceiros.html">Seja um parceiro</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-institucional">
+        <h3 id="footer-institucional">Institucional</h3>
+        <ul class="lf-footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="contato.html">Contato</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="politica-privacidade.html">Privacidade</a></li>
+        </ul>
+      </nav>
+      <div class="lf-footer-contact">
+        <h3>Fale conosco</h3>
+        <p><i class="fa-solid fa-globe" aria-hidden="true"></i><span>lfintermediacao.com.br</span></p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:contato@lfintermediacao.com.br">contato@lfintermediacao.com.br</a></p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=Alameda+Terracota+185+Sao+Caetano+do+Sul+SP+Brasil" target="_blank" rel="noopener noreferrer">Alameda Terracota, 185<br>Sala 626 - São Caetano do Sul / SP <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/5511992007886">+55 (11) 99200-7886</a></p>
+      </div>
+    </div>
+    <div class="lf-site-container lf-footer-bottom">
+      <span>© 2024 LF HUB INTERMEDIAÇÃO LTDA. Todos os direitos reservados.</span>
+      <a href="politica-privacidade.html" aria-current="page">Política de Privacidade</a>
+    </div>
+  </footer>
+
+</body>
+</html>

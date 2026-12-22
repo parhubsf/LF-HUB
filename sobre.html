@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a LF HUB, sua atuação na intermediação financeira e como conectamos empresas a parceiros especializados.">
+  <title>Sobre nós | LF HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/site-header-footer.css">
+  <script src="assets/site-menu.js" defer></script>
+  <style>
+    :root { --navy:#001326; --gold:#d6a342; --text:#142537; --muted:#47596c; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; background:#f8f8f7; color:var(--text); font-family:Montserrat, sans-serif; line-height:1.65; }
+    h1, h2, h3, p { margin:0; }
+    h1, h2, h3 { line-height:1.2; text-wrap:balance; }
+    a { color:inherit; }
+    :focus-visible { outline:3px solid #a77519; outline-offset:4px; }
+    .skip { position:absolute; z-index:30; left:1rem; top:1rem; padding:.65rem 1rem; color:var(--navy); background:#fff; transform:translateY(-200%); }
+    .skip:focus { transform:none; }
+    .about-wrap { width:min(1120px, calc(100% - 40px)); margin-inline:auto; }
+    .about-hero { background:var(--navy); color:#fff; }
+    .about-hero .about-wrap { display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(24px, 5vw, 72px); align-items:center; padding-block:clamp(38px, 6vw, 80px); }
+    .about-hero h1 { font-size:clamp(38px, 7vw, 72px); }
+    .about-hero p { margin-top:18px; color:#cbd7e2; max-width:43ch; }
+    .about-hero img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:12px; }
+    .about-section { padding-block:clamp(38px, 6vw, 72px); }
+    .about-section h2 { font-size:clamp(27px, 4vw, 44px); }
+    .about-section p { max-width:72ch; margin-top:14px; color:var(--muted); }
+    .about-process { background:radial-gradient(ellipse at 88% 2%, #163958, var(--navy) 65%); color:#fff; scroll-margin-top:20px; }
+    .about-process [hidden] { display:none; }
+    .process-actions { display:flex; flex-wrap:wrap; gap:4px 20px; border-bottom:1px solid #526b8470; margin-top:16px; }
+    .process-actions button { min-height:44px; padding:8px 2px; border:0; border-bottom:2px solid transparent; background:transparent; color:#c9d8e6; font:600 .875rem/1.4 Montserrat,sans-serif; cursor:pointer; }
+    .process-actions button:hover, .process-actions button[aria-pressed="true"] { color:#ffda91; }
+    .process-actions button[aria-pressed="true"] { border-bottom-color:var(--gold); }
+    .process-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px clamp(20px,5vw,54px); align-items:center; margin-top:22px; }
+    .process-copy { min-width:0; }
+    .process-copy article + article { margin-top:16px; }
+    .process-copy h3 { font-size:clamp(1.25rem,3vw,1.85rem); letter-spacing:-.025em; }
+    .process-copy p { color:#c9d8e6; margin-top:9px; }
+    .about-process[data-enhanced] .process-copy { display:grid; align-items:center; }
+    .about-process[data-enhanced] .process-copy article { grid-area:1/1; margin:0; }
+    .about-process[data-enhanced] .process-copy article[hidden], .about-process[data-enhanced] .process-detail[hidden] { display:block; visibility:hidden; }
+    .process-summary { position:relative; min-width:0; padding:clamp(18px,4vw,28px); border-radius:10px; background:#fff; color:var(--text); box-shadow:0 12px 30px #0003; }
+    .process-summary::before { content:""; display:block; width:30px; height:2px; background:var(--gold); margin-bottom:10px; }
+    .process-summary h3 { font-size:1.04rem; }
+    .process-summary dl, .process-summary dd { margin:0; }
+    .process-detail { border-top:1px solid #dfe6ec; margin-top:11px; padding-top:9px; }
+    .process-detail dt { font-weight:700; font-size:.88rem; }
+    .process-detail dd { color:var(--muted); font-size:.83rem; margin-top:3px; }
+    .process-copy .arrive, .process-detail.arrive { animation:about-process-enter .48s cubic-bezier(.22,1,.36,1) both; }
+    @keyframes about-process-enter { from { opacity:0; transform:translateY(7px); } }
+    .process-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .about-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .about-actions a { display:inline-flex; align-items:center; min-height:46px; padding:10px 16px; border:1px solid var(--navy); border-radius:5px; color:var(--navy); text-decoration:none; font-weight:700; font-size:.875rem; }
+    .about-actions a:first-child { background:var(--gold); border-color:var(--gold); }
+    .about-actions a:hover { text-decoration:underline; text-underline-offset:.2em; }
+    @media (max-width:700px) {
+      .about-hero .about-wrap, .process-grid { grid-template-columns:1fr; }
+      .process-actions { gap:4px 12px; }
+      .process-actions button { font-size:.78rem; }
+    }
+    @media (prefers-reduced-motion:reduce) { .about-process .arrive { animation:none; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="lf-site-header">
+    <div class="lf-site-container lf-header-inner">
+      <a class="lf-brand" href="index.html" aria-label="LF HUB — Página inicial">
+        <span class="lf-brand-symbol" aria-hidden="true"><span>LF</span></span>
+        <span class="lf-brand-wordmark" aria-hidden="true">
+          <span class="lf-brand-title">LF <strong>HUB</strong></span>
+          <span class="lf-brand-subtitle">INTERMEDIAÇÃO</span>
+        </span>
+      </a>
+      <button class="lf-menu-toggle" type="button" aria-label="Menu principal" aria-controls="navegacao" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+      <nav class="lf-nav" id="navegacao" aria-label="Navegação principal">
+        <a href="index.html">Home</a>
+        <a href="sobre.html" aria-current="page">Sobre nós</a>
+        <a href="solucoes.html">Soluções</a>
+        <a href="parceiros.html">Seja um parceiro</a>
+        <a href="contato.html">Contato</a>
+        <a class="lf-contact-button" href="https://wa.me/5511992007886"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="about-hero" aria-labelledby="abertura">
+      <div class="about-wrap">
+        <div>
+          <h1 id="abertura">Sobre nós</h1>
+          <p>A LF HUB atua na intermediação financeira e conecta empresas a parceiros especializados em crédito e estruturação de operações.</p>
+        </div>
+        <img src="assets/images/sobre-lfhub.jpg" width="1536" height="1024" alt="Três profissionais em uma conversa de negócios à mesa de reunião" fetchpriority="high">
+      </div>
+    </section>
+    <section class="about-section" aria-labelledby="quem-somos">
+      <div class="about-wrap">
+        <h2 id="quem-somos">Quem somos</h2>
+        <p>Fazemos a ponte entre empresas e parceiros financeiros. Partimos dos objetivos de cada negócio para avaliar alternativas com nossa rede e orientar os próximos passos. Acompanhamos o encaminhamento da operação, da conversa inicial à formalização, quando aprovada.</p>
+      </div>
+    </section>
+    <section class="about-section about-process" id="nossa-forma-de-atuacao" aria-labelledby="atuacao-titulo">
+      <div class="about-wrap">
+        <h2 id="atuacao-titulo">Nossa forma de atuação</h2>
+        <div class="process-actions" role="group" aria-label="Etapas do atendimento" hidden>
+          <button type="button" aria-pressed="true">Cenário</button>
+          <button type="button" aria-pressed="false">Alternativas</button>
+          <button type="button" aria-pressed="false">Encaminhamento</button>
+        </div>
+        <div class="process-grid">
+          <div class="process-copy">
+            <article><h3>Entendemos seu cenário</h3><p>Conversamos sobre o momento da empresa, seus objetivos e a necessidade financeira que motivou o contato.</p></article>
+            <article><h3>Avaliamos alternativas com parceiros</h3><p>Buscamos na nossa rede estruturas compatíveis com o perfil e os objetivos da empresa.</p></article>
+            <article><h3>Acompanhamos o encaminhamento</h3><p>Orientamos os próximos passos e acompanhamos a condução da operação junto aos parceiros envolvidos.</p></article>
+          </div>
+          <div class="process-summary">
+            <h3>Resumo da operação</h3>
+            <dl>
+              <div class="process-detail"><dt>Cenário da empresa</dt><dd>Objetivos e necessidade financeira.</dd></div>
+              <div class="process-detail"><dt>Alternativas avaliadas</dt><dd>Estruturas compatíveis com o perfil da empresa.</dd></div>
+              <div class="process-detail"><dt>Próximos passos</dt><dd>Encaminhamento aos parceiros envolvidos.</dd></div>
+            </dl>
+            <div class="process-status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about-section" aria-labelledby="proximo-passo">
+      <div class="about-wrap">
+        <h2 id="proximo-passo">Converse com a LF HUB</h2>
+        <p>Conheça as soluções ou fale com a equipe sobre a necessidade da sua empresa.</p>
+        <div class="about-actions">
+          <a href="solucoes.html">Conheça nossas soluções</a>
+          <a href="contato.html">Ir para Contato</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="lf-site-footer">
+    <div class="lf-site-container lf-footer-grid">
+      <div class="lf-footer-about">
+        <a class="lf-brand" href="index.html" aria-label="LF HUB — Página inicial">
+          <span class="lf-brand-symbol" aria-hidden="true"><span>LF</span></span>
+          <span class="lf-brand-wordmark" aria-hidden="true">
+            <span class="lf-brand-title">LF <strong>HUB</strong></span>
+            <span class="lf-brand-subtitle">INTERMEDIAÇÃO</span>
+          </span>
+        </a>
+        <p><strong>LF HUB INTERMEDIAÇÃO LTDA.</strong><br>Conectamos empresas às melhores soluções financeiras, com segurança, agilidade e relacionamento próximo.</p>
+      </div>
+      <nav aria-labelledby="footer-uteis">
+        <h3 id="footer-uteis">Links úteis</h3>
+        <ul class="lf-footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="sobre.html" aria-current="page">Sobre nós</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="solucoes.html">Soluções</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="parceiros.html">Seja um parceiro</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-institucional">
+        <h3 id="footer-institucional">Institucional</h3>
+        <ul class="lf-footer-links">
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="contato.html">Contato</a></li>
+          <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i><a href="politica-privacidade.html">Privacidade</a></li>
+        </ul>
+      </nav>
+      <div class="lf-footer-contact">
+        <h3>Fale conosco</h3>
+        <p><i class="fa-solid fa-globe" aria-hidden="true"></i><span>lfintermediacao.com.br</span></p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:contato@lfintermediacao.com.br">contato@lfintermediacao.com.br</a></p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=Alameda+Terracota+185+Sao+Caetano+do+Sul+SP+Brasil" target="_blank" rel="noopener noreferrer">Alameda Terracota, 185<br>Sala 626 - São Caetano do Sul / SP <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/5511992007886">+55 (11) 99200-7886</a></p>
+      </div>
+    </div>
+    <div class="lf-site-container lf-footer-bottom">
+      <span>© 2024 LF HUB INTERMEDIAÇÃO LTDA. Todos os direitos reservados.</span>
+      <a href="politica-privacidade.html">Política de Privacidade</a>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const section = document.querySelector('.about-process');
+      const controls = section.querySelector('.process-actions');
+      const buttons = [...controls.querySelectorAll('button')];
+      const descriptions = [...section.querySelectorAll('.process-copy article')];
+      const details = [...section.querySelectorAll('.process-detail')];
+      const status = section.querySelector('.process-status');
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let timer;
+      let active = 0;
+      let started = false;
+
+      function show(index, animate = false) {
+        active = index;
+        buttons.forEach((button, position) => {
+          button.setAttribute('aria-pressed', String(position === index));
+        });
+        descriptions.forEach((description, position) => {
+          description.hidden = position !== index;
+          description.classList.toggle('arrive', animate && !description.hidden);
+        });
+        details.forEach((detail, position) => {
+          const reveal = detail.hidden && position <= index;
+          detail.hidden = position > index;
+          detail.classList.toggle('arrive', animate && reveal);
+        });
+      }
+
+      function advance() {
+        if (active === details.length - 1) return;
+        timer = setTimeout(() => {
+          show(active + 1, true);
+          advance();
+        }, 2100);
+      }
+
+      function syncMotion() {
+        clearTimeout(timer);
+        if (motion.matches) {
+          section.removeAttribute('data-enhanced');
+          controls.hidden = true;
+          [...descriptions, ...details].forEach(item => {
+            item.hidden = false;
+            item.classList.remove('arrive');
+          });
+          started = true;
+          return;
+        }
+        section.setAttribute('data-enhanced', '');
+        controls.hidden = false;
+        show(active);
+      }
+
+      buttons.forEach((button, index) => {
+        button.addEventListener('click', () => {
+          started = true;
+          clearTimeout(timer);
+          show(index, !motion.matches && active !== index);
+          status.textContent = descriptions[index].querySelector('h3').textContent;
+        });
+      });
+      syncMotion();
+      motion.addEventListener('change', syncMotion);
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(([entry]) => {
+          if (!entry.isIntersecting) return;
+          observer.disconnect();
+          if (!started) {
+            started = true;
+            advance();
+          }
+        }, { threshold:.2 });
+        observer.observe(section);
+      }
+    })();
+  </script>
+</body>
+</html>
